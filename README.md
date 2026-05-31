@@ -1,9 +1,9 @@
 # Assets-Online-Banking-System-C-and-SQL
 For Group Project
 
-/n - para Hindi magdikit-dikit ang mga menu.
+/n - (new line, like when you press the enter key) para Hindi magdikit-dikit ang mga menu.
 
-struct ito yung para sa account.
+struct - (Blueprint) ito yung para sa account.
 
 6 ang menu natin
 1. Create Account
